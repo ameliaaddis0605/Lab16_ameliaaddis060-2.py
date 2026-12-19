@@ -11,3 +11,11 @@ with open("world_fires_1_day.csv") as f:
     reader = csv.reader(f)
     header_row = next(reader)
     print(header_row)
+
+for index, row in enumerate(reader):
+        if index >= 1000:
+            break
+        lat = float(row[0])
+        lon = float(row[1])
+        bright = float(row[2])
+        date = row[5]
